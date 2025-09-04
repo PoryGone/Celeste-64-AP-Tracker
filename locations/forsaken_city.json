@@ -551,7 +551,7 @@
 	},
 
 	{
-		"name": "Badeline Cassette Strawberry",
+		"name": "Badeline Island Cassette Strawberry",
 		"sections": [
 			{
 				"access_rules": [ "@Badeline Island Access, $Logic|29" ],
@@ -979,7 +979,7 @@
 		"visibility_rules": [ "" ],
 		"sections": [
 			{
-				"access_rules": [ "@Badeline Tower Lower Access, $Logic|408" ],
+				"access_rules": [ "@Badeline Tower Upper Access, $Logic|408" ],
 				"chest_unopened_img": "images/items/Checkpoint_Off.png",
 				"chest_opened_img": "images/items/Checkpoint_On.png",
 				"item_count": 1

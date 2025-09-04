@@ -88,7 +88,7 @@ location_hard_moves_logic = {
     ["Feather Chain Strawberry"] = {{"Feathers"}, {"Ground Dash", "Air Dash"}},
     ["Double Dash Puzzle Strawberry"] = {{"Double Dash Refills", "Traffic Blocks"}},
     ["Double Dash Spike Climb Strawberry"] = {{"Air Dash", "Climb"}, {"Double Dash Refills", "Air Dash"}},
-    ["Double Dash Spring Strawberry"] = {{"Air Dash", "Skid Jump"}, {"Double Dash Refills", "Springs", "Air Dash"}, {"Springs", "Ground Dash", "Air Dash"}},
+    ["Double Dash Spring Strawberry"] = {{"Air Dash"}},
     ["Badeline Tower Breakable Bottom Strawberry"] = {{"Breakable Blocks", "Air Dash"}},
 
     ["Theo Tower Lower Cassette Strawberry"] = {{"Cassettes", "Traffic Blocks", "Breakable Blocks", "Air Dash"}},
